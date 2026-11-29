@@ -9,7 +9,10 @@
 			"component": "minecraft:custom_name",
 			"cases": [
 				{
-					"when": "CUB1O7",
+					"when": [
+						"CUB1O7",
+						"Golden Days"
+					],
 					"model": {
 						"type": "minecraft:model",
 						"model": "minecraft:item/cub1o7"
