@@ -1,0 +1,21 @@
+{
+  "section": "tweaks",
+  "default_value": false,
+  "presets": {
+    "full_experience": true,
+    "reccomended": false,
+    "strict": false
+ },
+  "tooltip_images": {
+    "true": {
+      "texture": "homage:preview/old_wool/enabled.png",
+      "width": 152,
+      "height": 80
+    },
+    "false": {
+      "texture": "homage:preview/old_wool/disabled.png",
+      "width": 152,
+      "height": 80
+    }
+  }
+}
