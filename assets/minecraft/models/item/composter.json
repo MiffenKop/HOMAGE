@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/cauldron",
+  "textures": {
+    "layer0": "minecraft:item/composter"
+  }
+}
