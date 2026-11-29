@@ -4,7 +4,7 @@
 	"config.homage.golden_wheat.tooltip": "Changes wheat to be a golden colour",
         "config.homage.old_lava.tooltip": "Reverts lava to the pre 1.5 texture",
         "config.homage.old_wool.tooltip": "Reverts wool to the pre 1.12 texture",
-	"config.homage.variated_bookshelf.tooltip": "Temp",
+	"config.homage.variated_bookshelf.tooltip": "Edited version of the textures used in MC:SM",
 	"config.homage.netherrack_style": "Netherrack Remake",
 	"config.homage.storymode_egg": "Better Dragon Egg",
 	"config.homage.golden_wheat": "Golden Wheat",
