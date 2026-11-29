@@ -1,6 +1,11 @@
 {
   "section": "textures",
   "default_value": false,
+  "presets": {
+    "full_experience": true,
+    "reccomended": false,
+    "strict": false
+ },
   "tooltip_images": {
     "true": {
       "texture": "homage:preview/storymode_egg/enabled.png",
