@@ -1,5 +1,5 @@
 {
-  "section": "textures",
+  "section": "tweaks",
   "default_value": false,
   "presets": {
     "full_experience": true,
