@@ -8,12 +8,12 @@
  },
   "tooltip_images": {
     "true": {
-      "texture": "homage:preview/variated_bookshelf/enabled.png",
+      "texture": "homage:preview/old_lava/enabled.png",
       "width": 80,
       "height": 80
     },
     "false": {
-      "texture": "homage:preview/variated_bookshelf/disabled.png",
+      "texture": "homage:preview/old_lava/disabled.png",
       "width": 80,
       "height": 80
     }
