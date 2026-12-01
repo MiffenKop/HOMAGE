@@ -1,4 +1,6 @@
 {
+	"format_version": "26.3",
+	"credit": "Made by Miffen Kop!",
 	"texture_size": [64, 32],
 	"textures": {
 		"all": "block/straw_bed",
@@ -35,8 +37,8 @@
 			}
 		},
 		{
-			"from": [0, 0, 16],
-			"to": [16, 5, 18],
+			"from": [0.01, 0.01, 16.01],
+			"to": [15.99, 4.99, 17.99],
 			"faces": {
 				"east": {"uv": [8.25, 10, 8.75, 12.5], "texture": "#all", "cullface": "south"},
 				"west": {"uv": [11, 10.5, 11.5, 13], "texture": "#all", "cullface": "south"},
@@ -56,115 +58,39 @@
 			}
 		}
 	],
-  "display": {
-    "firstperson_righthand": {
-      "rotation": [
-        30,
-        340,
-        0
-      ],
-      "translation": [
-        0,
-        3,
-        0
-      ],
-      "scale": [
-        0.375,
-        0.375,
-        0.375
-      ]
-    },
-    "thirdperson_righthand": {
-      "rotation": [
-        30,
-        340,
-        0
-      ],
-      "translation": [
-        0,
-        3,
-        -2
-      ],
-      "scale": [
-        0.23,
-        0.23,
-        0.23
-      ]
-    },
-    "head": {
-      "translation": [
-        0,
-        10,
-        -8
-      ]
-    },
-    "gui": {
-      "rotation": [
-        30,
-        340,
-        0
-      ],
-      "translation": [
-        2,
-        3,
-        0
-      ],
-      "scale": [
-        0.5325,
-        0.5325,
-        0.5325
-      ]
-    },
-    "ground": {
-      "rotation": [
-        0,
-        180,
-        0
-      ],
-      "translation": [
-        0,
-        1,
-        2
-      ],
-      "scale": [
-        0.25,
-        0.25,
-        0.25
-      ]
-    },
-    "fixed": {
-      "rotation": [
-        270,
-        180,
-        0
-      ],
-      "translation": [
-        0,
-        4,
-        -3
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ]
-    },
-    "on_shelf": {
-      "rotation": [
-        90,
-        0,
-        0
-      ],
-      "translation": [
-        0,
-        14.5,
-        2.5
-      ],
-      "scale": [
-        0.9375,
-        0.9375,
-        0.9375
-      ]
-    }
-  }
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [30, -20, 0],
+			"translation": [0, 3, -2],
+			"scale": [0.23, 0.23, 0.23]
+		},
+		"firstperson_righthand": {
+			"rotation": [30, -20, 0],
+			"translation": [0, 3, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"ground": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 1, 2],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -20, 0],
+			"translation": [2, 3, 0],
+			"scale": [0.5325, 0.5325, 0.5325]
+		},
+		"head": {
+			"translation": [0, 10, -8]
+		},
+		"fixed": {
+			"rotation": [-90, -180, 0],
+			"translation": [0, 4, -3],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"on_shelf": {
+			"rotation": [90, 0, 0],
+			"translation": [0, 14.5, 2.5],
+			"scale": [0.9375, 0.9375, 0.9375]
+		}
+	}
 }
