@@ -1,0 +1,39 @@
+{
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "block/flower_pot",
+		"flowerpot": "block/flower_pot",
+		"cactus": "block/potted_catus"
+	},
+	"elements": [
+		{
+			"from": [5, 0, 5],
+			"to": [11, 6, 11],
+			"faces": {
+				"north": {"uv": [5, 10, 11, 16], "texture": "#flowerpot"},
+				"east": {"uv": [5, 10, 11, 16], "texture": "#flowerpot"},
+				"south": {"uv": [5, 10, 11, 16], "texture": "#flowerpot"},
+				"west": {"uv": [5, 10, 11, 16], "texture": "#flowerpot"},
+				"up": {"uv": [5, 5, 11, 11], "texture": "#flowerpot"},
+				"down": {"uv": [5, 5, 6, 11], "texture": "#flowerpot", "cullface": "down"}
+			}
+		},
+		{
+			"from": [6, 5, 5],
+			"to": [10, 16, 11],
+			"faces": {
+				"east": {"uv": [5, 5, 11, 16], "texture": "#cactus"},
+				"west": {"uv": [5, 5, 11, 16], "texture": "#cactus"}
+			}
+		},
+		{
+			"from": [5, 5, 6],
+			"to": [11, 16, 10],
+			"faces": {
+				"north": {"uv": [5, 5, 11, 16], "texture": "#cactus"},
+				"south": {"uv": [5, 5, 11, 16], "texture": "#cactus"},
+				"up": {"uv": [5, 1, 11, 5], "texture": "#cactus", "cullface": "up"}
+			}
+		}
+	]
+}
